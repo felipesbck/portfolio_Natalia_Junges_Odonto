@@ -129,7 +129,23 @@ footer{background:#fffaf7;border-top:1px solid #eadce3;color:#655b66;font-size:1
 .wordmark h1{font-size:clamp(36px,6.15vw,84px)}
 @media(max-width:790px){.nav-shell{gap:10px;width:calc(100% - 30px)}nav{gap:12px;font-size:14px}.brand{font-size:18px}.nav-contact{padding:7px 12px}}
 @media(max-width:620px){.wordmark h1{font-size:min(9.1vw,54px)}nav{gap:0}}
-.school{height:108px;display:flex;align-items:center;margin-bottom:20px}.school img{display:block;height:auto}.school .ufpr{width:157px;mix-blend-mode:multiply}.school .mandic{width:108px;border-radius:14px}.map-link,.channels a{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:#913f60;font-size:16px;min-height:44px}.map-link{margin-top:10px}.channels{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.channels a{background:#ffffffbd;border:1px solid #d4c3eb;padding:10px 16px;border-radius:28px;color:#664887;overflow-wrap:anywhere}.map-link:hover,.channels a:hover{text-decoration:underline;text-underline-offset:4px}.contact-layout>div:first-child{min-width:0}@media(max-width:620px){.contact-decoration{display:none}.channels a{font-size:15px;padding-inline:12px;max-width:100%}}</style>
+.school{height:108px;display:flex;align-items:center;margin-bottom:20px}.school img{display:block;height:auto}.school .ufpr{width:157px;mix-blend-mode:multiply}.school .mandic{width:108px;border-radius:14px}.map-link,.channels a{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:#913f60;font-size:16px;min-height:44px}.map-link{margin-top:10px}.channels{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.channels a{background:#ffffffbd;border:1px solid #d4c3eb;padding:10px 16px;border-radius:28px;color:#664887;overflow-wrap:anywhere}.map-link:hover,.channels a:hover{text-decoration:underline;text-underline-offset:4px}.contact-layout>div:first-child{min-width:0}@media(max-width:620px){.contact-decoration{display:none}.channels a{font-size:15px;padding-inline:12px;max-width:100%}}
+.social{display:flex;align-items:center;gap:6px}
+.social a{display:grid;place-items:center;width:42px;height:42px;border-radius:50%}
+.social a:hover{background:#f8e2ea}
+.social svg{width:27px;height:27px}
+.social a:last-child svg{border-radius:28%;background:radial-gradient(circle at 28% 105%,#ffdf69 3%,#ff7739 26%,#e52a75 53%,#a230ae 75%,#525edb)}
+#contato .social{margin-top:20px;gap:12px}
+#contato .social a{background:white;width:52px;height:52px;box-shadow:0 3px 9px #7659a11c}
+#contato .social a:hover{transform:translateY(-2px)}
+#contato .social svg{width:31px;height:31px}
+.treatment-icon svg{width:54px;height:54px}.contact-decoration svg{width:70%;transform:rotate(10deg)}
+.nav-shell{gap:12px}nav{margin-left:auto;gap:clamp(12px,2vw,26px)}
+#onde-atendo article{display:flex;flex-direction:column;align-items:flex-start}#onde-atendo article p{margin-bottom:12px}#onde-atendo .map-link{margin-top:auto}
+@media(max-width:880px){.nav-shell{width:calc(100% - 28px);gap:6px}.brand{font-size:18px}nav{gap:10px;font-size:14px}.nav-contact{padding:7px 10px}.social{gap:0}}
+@media(max-width:760px){.menu-toggle{display:block;order:3}.nav-shell{min-height:62px}.nav-shell .social{margin-left:auto}nav{display:none;position:absolute;top:61px;left:0;right:0;background:#fffaf7;flex-direction:column;padding:12px 18px;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:10px}.nav-contact{text-align:center}}
+@media(max-width:385px){.brand-star{display:none}.nav-shell{gap:0}.brand{font-size:16px}.nav-shell .social a{width:36px}.nav-shell .social svg{width:23px;height:23px}}
+</style>
   
 </head>
 <body>
@@ -140,7 +156,7 @@ footer{background:#fffaf7;border-top:1px solid #eadce3;color:#655b66;font-size:1
       <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span><span></span></button>
       <nav id="nav" aria-label="Navegação principal">
         <a href="#formacao">Formação</a><a href="#onde-atendo">Onde atendo</a><a href="#tratamentos">Tratamentos</a><a href="#contato" class="nav-contact">Contato</a>
-      </nav>
+      </nav><div class="social"><a href="mailto:nataliajunges@outlook.com" aria-label="Enviar e-mail para a Dra. Natália" title="Enviar e-mail"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="2" width="19" height="23" rx="3" fill="#1768bd"/><path fill="#46baf5" d="M10 9h19v12H10z"/><path fill="#0957aa" d="M7 13h24v16H7z"/><path fill="#fff" d="M7 13h24L19 22z"/><path fill="#1493e4" d="M7 13l12 8 12-8v14q0 2-2 2H9q-2 0-2-2z"/><rect x="1" y="8" width="16" height="17" rx="2" fill="#0757a7"/><ellipse cx="9" cy="16.5" rx="4" ry="5" stroke="white" stroke-width="2.2"/></svg></a><a href="https://www.instagram.com/nataliajunges_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Dra. Natália" title="Instagram"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke="white" stroke-width="2.5"><rect x="6" y="6" width="20" height="20" rx="6"/><circle cx="16" cy="16" r="4.9"/></g><circle cx="22" cy="10" r="1.5" fill="white"/></svg></a></div>
     </div>
   </header>
 
@@ -201,8 +217,8 @@ footer{background:#fffaf7;border-top:1px solid #eadce3;color:#655b66;font-size:1
       <div class="wrap">
         <div class="section-intro"><h2>Onde atendo <span aria-hidden="true">✧</span></h2></div>
         <div class="education-grid">
-          <article class="education-card"><h3>Dra. Regina Lourenço</h3><p>São José dos Pinhais, PR</p><a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Bar%C3%A3o%20do%20Cerro%20Azul%2C%201084%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Pinhais%2C%20PR%2C%20Brasil&amp;query_place_id=ChIJmZfCYoX33JQRWG1LaBVgHyo">Ver no Google Maps <span aria-hidden="true">↗</span></a></article>
-          <article class="education-card"><h3>Gandelman Odontologia</h3><p>Hugo Lange, Curitiba, PR</p><a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Vald%C3%ADvia%2C%20572%2C%20Hugo%20Lange%2C%20Curitiba%2C%20PR%2C%20Brasil&amp;query_place_id=ChIJ4YB7Rmbl3JQRFuFQoe7j5m8">Ver no Google Maps <span aria-hidden="true">↗</span></a></article>
+          <article class="education-card"><h3>Dra. Regina Lourenço</h3><p>Rua Barão do Cerro Azul, 1084<br>Edifício Comercial Brey, sala 20<br>Centro, São José dos Pinhais – PR<br>CEP 83005-430</p><a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Bar%C3%A3o%20do%20Cerro%20Azul%2C%201084%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Pinhais%2C%20PR%2C%20Brasil&amp;query_place_id=ChIJmZfCYoX33JQRWG1LaBVgHyo">Ver no Google Maps <span aria-hidden="true">↗</span></a></article>
+          <article class="education-card"><h3>Gandelman Odontologia</h3><p>Rua Valdívia, 572<br>2º andar, sala 03<br>Hugo Lange, Curitiba – PR<br>CEP 80040-260</p><a class="map-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Vald%C3%ADvia%2C%20572%2C%20Hugo%20Lange%2C%20Curitiba%2C%20PR%2C%20Brasil&amp;query_place_id=ChIJ4YB7Rmbl3JQRFuFQoe7j5m8">Ver no Google Maps <span aria-hidden="true">↗</span></a></article>
         </div>
       </div>
     </section>
@@ -212,9 +228,9 @@ footer{background:#fffaf7;border-top:1px solid #eadce3;color:#655b66;font-size:1
       <div class="wrap">
         <div class="section-intro"><h2>Tratamentos e atendimentos <span aria-hidden="true">✧</span></h2><p>Áreas em que tenho experiência profissional.</p></div>
         <div class="treatments-grid">
-          <article class="treatment-card"><div class="treatment-icon icon-mint" aria-hidden="true"><i class="tooth"></i><span class="little-sparkle">✦</span></div><h3>Odontopediatria</h3><p>Atendimentos odontológicos infantis, respeitando o ritmo de cada criança.</p></article>
-          <article class="treatment-card"><div class="treatment-icon icon-pink" aria-hidden="true"><i class="tooth"></i><span class="little-sparkle">♡</span></div><h3>Clínica geral</h3><p>Atendimento odontológico e cuidado com a saúde bucal.</p></article>
-          <article class="treatment-card"><div class="treatment-icon icon-lavender" aria-hidden="true"><i class="scan"></i><span class="little-sparkle">✧</span></div><h3>Escaneamento odontológico</h3><p>Experiência com escaneamentos de adultos e crianças.</p></article>
+          <article class="treatment-card"><div class="treatment-icon icon-mint" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M32 12C23 7 15 7 11 15C6 24 14 31 15 39C16 48 19 57 23 57C28 57 26 39 32 39S36 57 41 57C45 57 48 48 49 39C50 31 58 24 53 15C49 7 41 7 32 12Z" fill="#fff" stroke="currentColor" stroke-width="3"/><g fill="#50445b"><circle cx="23" cy="25" r="2.3"/><circle cx="41" cy="25" r="2.3"/></g><path d="M28 29q4 6 8 0" stroke="#50445b" stroke-width="2.5"/><path d="M20 31h3m18 0h3" stroke="#f4abb2" stroke-width="3"/></svg></div><h3>Odontopediatria</h3><p>Atendimentos odontológicos infantis, respeitando o ritmo de cada criança.</p></article>
+          <article class="treatment-card"><div class="treatment-icon icon-pink" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M32 12C23 7 15 7 11 15C6 24 14 31 15 39C16 48 19 57 23 57C28 57 26 39 32 39S36 57 41 57C45 57 48 48 49 39C50 31 58 24 53 15C49 7 41 7 32 12Z" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M17 23q0-7 7-7" stroke="#efb2cb" stroke-width="3"/><path d="M49 2q1 11 11 12-10 2-11 12-2-10-12-12Q47 13 49 2Z" fill="#ffe29b" stroke="#bf7a45" stroke-width="2"/></svg></div><h3>Clínica geral</h3><p>Atendimento odontológico e cuidado com a saúde bucal.</p></article>
+          <article class="treatment-card"><div class="treatment-icon icon-lavender" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke="currentColor" stroke-width="3"><rect x="4" y="9" width="56" height="38" rx="5" fill="white"/><path d="M5 40h54M28 47l-2 8m10-8 2 8M20 55h24"/></g><g transform="translate(18 10) scale(.44)"><path d="M32 12C23 7 15 7 11 15C6 24 14 31 15 39C16 48 19 57 23 57C28 57 26 39 32 39S36 57 41 57C45 57 48 48 49 39C50 31 58 24 53 15C49 7 41 7 32 12Z" fill="#fff" stroke="currentColor" stroke-width="3"/></g><path d="M13 25h38" stroke="#4eb9ab" stroke-width="2" stroke-dasharray="3 3"/></svg></div><h3>Escaneamento odontológico</h3><p>Experiência com escaneamentos de adultos e crianças.</p></article>
         </div>
         <p class="note">Cada tratamento é definido de acordo com a avaliação individual.</p>
       </div>
@@ -223,8 +239,8 @@ footer{background:#fffaf7;border-top:1px solid #eadce3;color:#655b66;font-size:1
     <section id="contato" class="section section-lavender magic-section">
       <div class="magic-trail" aria-hidden="true"></div>
       <div class="wrap contact-layout">
-        <div><h2>Vamos conversar? <span aria-hidden="true">✧</span></h2><p>Dra. Natália Rocha Junges<br>Cirurgiã-dentista · CRO-PR 37606</p><div class="channels"><a href="mailto:nataliajunges@outlook.com">nataliajunges@outlook.com</a><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/nataliajunges_/">Instagram · @nataliajunges_ <span aria-hidden="true">↗</span></a></div></div>
-        <div class="contact-decoration" aria-hidden="true"><i class="tooth"></i><span>✦</span><span>✧</span></div>
+        <div><h2>Vamos conversar? <span aria-hidden="true">✧</span></h2><p>Dra. Natália Rocha Junges<br>Cirurgiã-dentista · CRO-PR 37606</p><div class="social"><a href="mailto:nataliajunges@outlook.com" aria-label="Enviar e-mail para a Dra. Natália" title="Enviar e-mail"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="2" width="19" height="23" rx="3" fill="#1768bd"/><path fill="#46baf5" d="M10 9h19v12H10z"/><path fill="#0957aa" d="M7 13h24v16H7z"/><path fill="#fff" d="M7 13h24L19 22z"/><path fill="#1493e4" d="M7 13l12 8 12-8v14q0 2-2 2H9q-2 0-2-2z"/><rect x="1" y="8" width="16" height="17" rx="2" fill="#0757a7"/><ellipse cx="9" cy="16.5" rx="4" ry="5" stroke="white" stroke-width="2.2"/></svg></a><a href="https://www.instagram.com/nataliajunges_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Dra. Natália" title="Instagram"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke="white" stroke-width="2.5"><rect x="6" y="6" width="20" height="20" rx="6"/><circle cx="16" cy="16" r="4.9"/></g><circle cx="22" cy="10" r="1.5" fill="white"/></svg></a></div></div>
+        <div class="contact-decoration" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M32 12C23 7 15 7 11 15C6 24 14 31 15 39C16 48 19 57 23 57C28 57 26 39 32 39S36 57 41 57C45 57 48 48 49 39C50 31 58 24 53 15C49 7 41 7 32 12Z" fill="#fff" stroke="currentColor" stroke-width="3"/><g fill="#50445b"><circle cx="23" cy="25" r="2.3"/><circle cx="41" cy="25" r="2.3"/></g><path d="M28 29q4 6 8 0" stroke="#50445b" stroke-width="2.5"/><path d="M20 31h3m18 0h3" stroke="#f4abb2" stroke-width="3"/></svg><span>✦</span><span>✧</span></div>
       </div>
     </section>
   </main>
